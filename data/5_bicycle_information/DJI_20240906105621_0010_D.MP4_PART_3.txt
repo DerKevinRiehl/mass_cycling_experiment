@@ -1,0 +1,35 @@
+BICYCLE_1	red helmet, blue shirt, gray backpack, black trowsers, white shoes
+	traj 6
+
+BICYCLE_2	black helmet, black shirt, black backpack, blue trowsers, white shoes
+	traj 4
+	
+BICYCLE_3	black helmet, blue darkblue shirt, no backpack, gray trowsers, black shoes
+	traj 2, 15
+	
+BICYCLE_4	no helmet, red-dot shit, no backpack, black trowser, white shoes
+	traj 19
+	
+BICYCLE_5	no helmet, black shirt, no backpack, blue trowsers, ??? shoes
+	traj 12
+	
+BICYCLE_6	black helmet, hellblau shirt, black backpack, blue trowsers, white shoes
+	traj 17
+	
+BICYCLE_7	black helmet, blus hisrt, no backpack, black-short trowsers, ??? shoes
+	traj 10, 16
+	
+BICYCLE_8	no helmet, black shirt, black backpack, black trowsers, sandals shoes
+	traj 47
+
+BICYCLE_9	no helmet, blue shirt, no backpack, gray trwosers, black shoes, lastenfahrrad
+	traj 7
+
+BICYCLE_10	no helmet, lightblue shirt, black sholder line, no backpack, black trowsers, black shoes
+	traj 18, 3
+	
+BICYCLE_11	no helmet, white shirt, beige trowsers, no backpack, ??? shoes
+	traj 11
+	
+BICYCLE_12	black helmet, darkblue shirt, no backpack, gray trowsers, 
+	traj 5

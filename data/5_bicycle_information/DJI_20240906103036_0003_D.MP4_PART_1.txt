@@ -1,0 +1,17 @@
+BICYCLE_1	red helmet, blue shirt, gray backpack, black trowsers, white shoes
+	 traj 12
+
+BICYCLE_18	black hat, yellow shirt, black trowsers, bluewhite shooes, skincolor black
+	traj 18
+
+BICYCLE_8	no helmet, black shirt, black backpack, black trowsers, sandals shoes
+	 traj 14
+	
+BICYCLE_21	blue helmet, strong blue shirt, no backpack, black trowsers, black shoes
+	traj 27
+	
+BICYCLE_22	no helmet, darkblue shirt short, no backpack, blue trowsers, black shoes
+	traj 25,20
+	
+BICYCLE_23	black helmet, black shirt, long open jacket?, no backpack, beige trowsers, black shoes
+	traj 5

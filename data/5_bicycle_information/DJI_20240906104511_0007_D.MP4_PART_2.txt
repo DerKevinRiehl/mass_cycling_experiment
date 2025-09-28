@@ -1,0 +1,62 @@
+BICYCLE_16	blue helmet, black shirt short sleeves, gray trowsers, black shoes
+	 traj 2
+	 
+BICYCLE_7	black helmet, blus shirt, no backpack, black-short trowsers, ??? shoes
+	traj 12 (above)
+	
+BICYCLE_17	gray capy, beige shirt, brown trowsers, black/white shoes, lastenfahrrad
+	 traj 13,15
+	
+BICYCLE_4	no helmet, red-dot shit, no backpack, black trowser, white shoes
+	 traj ??
+	 
+BICYCLE_18	black hat, yellow shirt, black trowsers, bluewhite shooes, skincolor black
+	traj ??
+
+BICYCLE_19	gray hair, strongblue shirt, blue trowsers, black backpack, black shoes
+	traj ??
+	
+BICYCLE_2	black helmet, black shirt, black backpack, blue trowsers, white shoes
+	traj ??
+
+BICYCLE_3	black helmet, blue darkblue shirt, no backpack, gray trowsers, black shoes
+	traj ??
+
+BICYCLE_11	no helmet, white shirt, beige trowsers, no backpack, ??? shoes
+	traj ??
+	
+BICYCLE_14	white cappy, gray/blue shirt short, white backpack, white shoes, white trowsers?
+	traj ??
+
+BICYCLE_6	black helmet, hellblau shirt, black backpack, blue trowsers, white shoes
+	traj ??
+	 
+BICYCLE_9	no helmet, blue shirt, no backpack, gray trwosers, black shoes, lastenfahrrad
+	traj ??
+	
+BICYCLE_5	no helmet, black shirt, no backpack, blue trowsers, ??? shoes
+	traj ??
+	
+BICYCLE_8	no helmet, black shirt, black backpack, black trowsers, sandals shoes
+	traj ??
+	 	
+BICYCLE_13	girl, short sleeves, no helmet, white shirt, black trowsers, white shoes, fahrradkorb
+	traj ??
+	 
+BICYCLE_1	red helmet, blue shirt, gray backpack, black trowsers, white shoes
+	traj ??
+ 
+BICYCLE_10	no helmet, lightblue shirt, black sholder line, no backpack, black trowsers, black shoes
+	traj ??
+	
+BICYCLE_15	white helmet, blue shirt long sleeves, no backpack, blue trowsers, black shoes
+ 	traj ??
+	
+BICYCLE_27	no helmet, black shirt short, no backpack, black trowsers, black shoes
+	traj ??
+	
+BICYCLE_28	black helmet, black shirt short, no backpack, ??? trowsers, blau gepäckträger
+	traj ??
+	
+	 
+

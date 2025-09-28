@@ -1,0 +1,6 @@
+BICYCLE_1	red helmet, blue shirt, gray backpack, black trowsers, white shoes
+BICYCLE_2	black helmet, black shirt, black backpack, blue trowsers, ??? shoes
+BICYCLE_3	black helmet, blue darkblue shirt, no backpack, gray trowsers, black shoes
+BICYCLE_4	no helmet, red-dot shit, no backpack, black trowser, white shoes
+BICYCLE_5	no helmet, black shirt, no backpack, blue trowsers, ??? shoes
+BICYCLE_6	black helmet, hellblau shirt, black backpack, blue trowsers, white shoes
