@@ -1,7 +1,9 @@
 # mass_cycling_experiment
 
 ## Watch on Youtube:
-[![Watch the video](fotos/Thumbnail.PNG)](https://www.youtube.com/watch?v=-UbFwMcpJNk)
+
+<a href="https://www.youtube.com/watch?v=-UbFwMcpJNk"> <img src="fotos/Thumbnail.PNG" width="49%" /> </a>
+<a href="https://www.youtube.com/watch?v=b4SxqPf-qpQ"> <img src="fotos/Thumbnail2.PNG" width="49%" /> </a> 
 
 
 ## Dataset:
@@ -79,8 +81,8 @@ Start with 6 cyclists. Add 3 cyclists every minute. With the gradual increment o
 - **Stage 2: Stop-and-go traffic with a wide lane width (3.5 m)**
 See if we can allow everyone from stage 1 to stay in the ring and continue stage 2. If it is too crowded, we may ask some to leave the ring first.
 Every two minutes, one helper serves as a virtual traffic light to stop the flow in the ring for a while to create disturbance and backward propagating wave. The stopping time lengths: [10, 20, 30 s]. Depends on the number of participants we have. When they all stop, the helper switches to green.
-- **Stage 3: Undersaturated state with a wide lane width (2.0 m)**
-- **Stage 4: Stop-and-go traffic with a wide lane width (2.0 m)**
+- **Stage 3: Undersaturated state with a wide lane width (2.5 m)**
+- **Stage 4: Stop-and-go traffic with a wide lane width (2.5 m)**
 In stages 3 and 4, we do the same as in stages 1 and 2 but narrow the lane width to 2.5 m.
 
 **Guiding Principles & Intructions:**
@@ -108,6 +110,8 @@ All videos were recorded with a *DJI Mini 4 Pro*, at a resolution of 3840 x 2160
 | DJI_20240906105621_0010_D.MP4 | 10:56:21, Sep 06 2024 | 04:05 | 3.50 GB |
 | DJI_20240906110027_0011_D.MP4 | 11:00:27, Sep 06 2024 | 04:04 | 3.50 GB |
 | DJI_20240906110432_0012_D.MP4 | 11:04:32, Sep 06 2024 | 00:28 | 426 MB |
+| | | | |
+| | **Total** | 30:07 | 25.7 GB |
 
 ## Sequence Overview
 
