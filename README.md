@@ -12,7 +12,7 @@
 
 ## Introduction:
 This article presents aerial video recordings and trajectory data collected during a controlled mass-cycling experiment during the Cycling Research Board Conference in Zürich on 06th September 2024. 
-26 cyclists were recorded for a total duration of 30 minutes with a drone from above, and bicycle trajectories were extracted using computer vision and Kalman filtering methodology. 
+28 cyclists were recorded for a total duration of 30 minutes with a drone from above, and bicycle trajectories were extracted using computer vision and Kalman filtering methodology. 
 As part of the controlled experiment, the number of simultaneous cyclists on the track varied between 6 and 22, the lane width varied between 2.5 and 3.75m, and the flow was disrupted several times to observe acceleration and deacceleration manoeuvres.
 
 The data provided in this article offers a valuable resource for researchers, industry representatives, public authorities, and other parties interested in the traffic flow dynamics of active modes of travel. 
@@ -40,7 +40,7 @@ In this **ReadMe** file you will find information on...
 
 ## Experiment Overview
 
-**Summary:** The mass-cycling experiment with 23 cycling participants took place on Sepetember 06th 2024 beginning from 10:15 AM at the ring road near Albert-Einstein-Garage at ETH Zürich Hönggerberg Campus (47.40848212879334, 8.505364636467988).
+**Summary:** The mass-cycling experiment with 28 cycling participants took place on Sepetember 06th 2024 beginning from 10:15 AM at the ring road near Albert-Einstein-Garage at ETH Zürich Hönggerberg Campus (47.40848212879334, 8.505364636467988).
 
 **Objectives:**
 - To observe mass-cycling traffic dynamics in a controlled setup
@@ -239,6 +239,8 @@ Installation instructions and further instructions on the code in `./src/` and d
 
 ## Acknowledgements:
 We would like to thank Catherine Elliot and the other organizers of the *Cycling Research Board Conference (CRB2024)*, and the initiative *Pro Velo Canton Zurich* for promoting the mass-cycling experiment amongst all the experiment participants. Moreover, we would like to thank Judith van den Hoeven for facilitating the coordination with participants, and *Veloplan GmbH* for the provision of bikes. 
+
+Research was partially funded by the "BikeZ: Model Suite for Mass Cycling as a Service Simulation" Innovation project supported by Innosuisse (grant agreement: 123.077 IP-SBM).
 
 ## Publications
 ```
