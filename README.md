@@ -76,14 +76,14 @@ Bicylists can enter the ring from one on-ramp (green point) and leave the ring f
 Resting participants wait in the designated waiting zone (black color).
 
 **Experiment Schedule:**
-- **Stage 1: Undersaturated state with a wide lane width (3.5 m)**
+- **Stage 1: Undersaturated state with a narrow lane width (2.5 m)**
 Start with 6 cyclists. Add 3 cyclists every minute. With the gradual increment of the number of cyclists, we can produce the undersaturated traffic states on the FD. Some small disturbance may occur near the on-ramp when the density is large enough, creating some congested states.
-- **Stage 2: Stop-and-go traffic with a wide lane width (3.5 m)**
+- **Stage 2: Stop-and-go traffic with a narrow lane width (2.5 m)**
 See if we can allow everyone from stage 1 to stay in the ring and continue stage 2. If it is too crowded, we may ask some to leave the ring first.
 Every two minutes, one helper serves as a virtual traffic light to stop the flow in the ring for a while to create disturbance and backward propagating wave. The stopping time lengths: [10, 20, 30 s]. Depends on the number of participants we have. When they all stop, the helper switches to green.
-- **Stage 3: Undersaturated state with a wide lane width (2.5 m)**
-- **Stage 4: Stop-and-go traffic with a wide lane width (2.5 m)**
-In stages 3 and 4, we do the same as in stages 1 and 2 but narrow the lane width to 2.5 m.
+- **Stage 3: Undersaturated state with a wide lane width (3.75 m)**
+- **Stage 4: Stop-and-go traffic with a wide lane width (3.75 m)**
+In stages 3 and 4, we do the same as in stages 1 and 2 but with wider lane width to 3.75 m.
 
 **Guiding Principles & Intructions:**
 - **Desired speed distribution:** To stimulate overtaking behavior, we assign each participant a desired speed. Ask the person to ride as close as possible to the assigned speed. Before the experiment starts, we let them draw lots from a box. There will be three speeds in the box: 10 km/h, 12.5 km/h, 15 km/h.
@@ -207,15 +207,15 @@ All videos were recorded with a *DJI Mini 4 Pro*, at a resolution of 3840 x 2160
 | BICYCLE_6 | normal | black helmet | black | lightblue | blue | white | white | - |
 | BICYCLE_7 | normal | black helmet | - | blue | black | - | white | short trousers |
 | BICYCLE_8 | normal | - | black | black | black | black sandals | white | - |
-| BICYCLE_9 | lastenfahrrad | - | - | blue | gray | black | white | - |
+| BICYCLE_9 | cargo_bike | - | - | blue | gray | black | white | - |
 | BICYCLE_10 | normal | - | - | lightblue | black | black | white | black line sholder |
 | BICYCLE_11 | normal | - | - | white | beige | - | white | - |
 | BICYCLE_12 | normal | black helmet | - | darkblue | gray | - | white | - |
-| BICYCLE_13 | fahrradkorb_vorn | - | - | white | black | white | white | short sleeves, female |
+| BICYCLE_13 | basket_front | - | - | white | black | white | white | short sleeves, female |
 | BICYCLE_14 | normal | white hat | white | grayblue | white | white | white | - |
 | BICYCLE_15 | normal | white helmet | - | blue | blue | black | white | long sleeves |
 | BICYCLE_16 | normal | blue helmet | - | black | gray | black | white | short sleeves |
-| BICYCLE_17 | lastenfahrrad | gray hat | - | beige | brown | blackwhite | white | - |
+| BICYCLE_17 | cargo_bike | gray hat | - | beige | brown | blackwhite | white | - |
 | BICYCLE_18 | normal | black hat | - | yellow | black | bluewhite | black | - |
 | BICYCLE_19 | normal | gray hair | black | strongblue | blue | black | white | - |
 | BICYCLE_20 | normal | black hair | - | black | blue | black | white | - |
@@ -224,6 +224,8 @@ All videos were recorded with a *DJI Mini 4 Pro*, at a resolution of 3840 x 2160
 | BICYCLE_23 | normal | black helmet | - | black | beige | black | white | long open jacket |
 | BICYCLE_24 | normal | - | - | darkblue | blue | brown | white | - |
 | BICYCLE_26 | normal | white helmet | black | white | black | white | white | short sleeves, trowsers |
+| BICYCLE_27 | normal | - | - | black | black | black | white | short sleeves |
+| BICYCLE_28 | basket_back | black helmet | - | black | black | black | white | short sleeves, blauer gepäckträger |
 
 ## Installation & Run Instructions for Reproduction
 The generation and processing of the video and trajectory data has been conducted following this methodology:
