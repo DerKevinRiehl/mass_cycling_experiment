@@ -94,7 +94,7 @@ In stages 3 and 4, we do the same as in stages 1 and 2 but with wider lane width
 - The experiment was organized by Ying-Chuan Ni, Kevin Riehl, Dr. Anastasios Kouvelas, and Dr. Michail A. Makridis. 
 - During the experiment, Ying-Chuan Ni, Shaimaa ElBaklish were coordinating the situation in the field, supported by the invited helpers: Linghang Sun, Kimia Chavoshi, Yifan Zhang, Qishen Zhou, Dr. Anastasios Kouvelas. 
 - The drone was controlled by Martin Wieser, hired from ETH Zürich Multimedia Team.
-- The bicycles were provided by Judith van den Hoeven and *VeloPlan GmbH*, and the experiment was promoted during the *Cycling Research Board Conference 2024 (CRB)* and the initiative *proVelo Zurich*.
+- The bicycles were provided by Judith van den Hoeven and *VeloPlan GmbH*, and the experiment was promoted during the *Cycling Research Board Conference 2024 (CRB)* and the initiative *Pro Velo Canton Zurich*.
 
 ## Video Overview
 All videos were recorded with a *DJI Mini 4 Pro*, at a resolution of 3840 x 2160 pixels, and a rate of 25 frames per second.
@@ -238,7 +238,7 @@ Installation instructions and further instructions on the code in `./src/` and d
 
 
 ## Acknowledgements:
-We would like to thank Catherine Elliot and the other organizers of the *Cycling Research Board Conference (CRB2024)*, and the initiative *proVelo Zurich* for promoting the mass-cycling experiment amongst the conference participants. Moreover, we would like to thank Judith van den Hoeven for facilitating the coordination with participants, and *Veloplan GmbH* for the provision of bikes. 
+We would like to thank Catherine Elliot and the other organizers of the *Cycling Research Board Conference (CRB2024)*, and the initiative *Pro Velo Canton Zurich* for promoting the mass-cycling experiment amongst all the experiment participants. Moreover, we would like to thank Judith van den Hoeven for facilitating the coordination with participants, and *Veloplan GmbH* for the provision of bikes. 
 
 ## Publications
 ```
