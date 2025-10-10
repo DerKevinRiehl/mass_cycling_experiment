@@ -11,7 +11,7 @@
 
 
 ## Introduction:
-This article presents aerial video recordings and trajectory data collected during a controlled mass-cycling experiment during the Cycling Research Board Conference in Zürich on 06th September 2024. 
+This article presents aerial video recordings and trajectory data collected during a controlled mass-cycling experiment during the Cycling Research Board Annual Meeting in Zürich on 06th September 2024. 
 28 cyclists were recorded for a total duration of 30 minutes with a drone from above, and bicycle trajectories were extracted using computer vision and Kalman filtering methodology. 
 As part of the controlled experiment, the number of simultaneous cyclists on the track varied between 6 and 22, the lane width varied between 2.5 and 3.75m, and the flow was disrupted several times to observe acceleration and deacceleration manoeuvres.
 
@@ -94,22 +94,22 @@ In stages 3 and 4, we do the same as in stages 1 and 2 but with wider lane width
 - The experiment was organized by Ying-Chuan Ni, Kevin Riehl, Dr. Anastasios Kouvelas, and Dr. Michail A. Makridis. 
 - During the experiment, Ying-Chuan Ni, Shaimaa ElBaklish were coordinating the situation in the field, supported by the invited helpers: Linghang Sun, Kimia Chavoshi, Yifan Zhang, Qishen Zhou, Dr. Anastasios Kouvelas. 
 - The drone was controlled by Martin Wieser, hired from ETH Zürich Multimedia Team.
-- The bicycles were provided by Judith van den Hoeven and *VeloPlan GmbH*, and the experiment was promoted during the *Cycling Research Board Conference 2024 (CRB)* and the initiative *Pro Velo Canton Zurich*.
+- The bicycles were provided by Judith van den Hoeven and *VeloPlan GmbH*, and the experiment was promoted during the *Cycling Research Board Annual Meeting 2024 (CRB)* and the initiative *Pro Velo Kanton Zurich*.
 
 ## Video Overview
 All videos were recorded with a *DJI Mini 4 Pro*, at a resolution of 3840 x 2160 pixels, and a rate of 25 frames per second.
 
-| video_file | recording_time | duration | size |
-|------------|----------------|----------|------|
-| DJI_20240906103036_0003_D.MP4 | 10:30:36, Sep 06 2024 | 04:06 | 3.50 GB |
-| DJI_20240906103442_0004_D.MP4 | 10:34:42, Sep 06 2024 | 04:07 | 3.50 GB |
-| DJI_20240906103850_0005_D.MP4 | 10:38:50, Sep 06 2024 | 04:08 | 3.50 GB |
-| DJI_20240906104511_0007_D.MP4 | 10:45:11, Sep 06 2024 | 04:05 | 3.50 GB |
-| DJI_20240906104917_0008_D.MP4 | 10:49:17, Sep 06 2024 | 04:04 | 3.50 GB |
-| DJI_20240906105321_0009_D.MP4 | 10:53:21, Sep 06 2024 | 00:56 | 836 MB |
-| DJI_20240906105621_0010_D.MP4 | 10:56:21, Sep 06 2024 | 04:05 | 3.50 GB |
-| DJI_20240906110027_0011_D.MP4 | 11:00:27, Sep 06 2024 | 04:04 | 3.50 GB |
-| DJI_20240906110432_0012_D.MP4 | 11:04:32, Sep 06 2024 | 00:28 | 426 MB |
+| video_file | recording_time | duration | size | lane_with |
+|------------|----------------|----------|------|-----------|
+| DJI_20240906103036_0003_D.MP4 | 10:30:36, Sep 06 2024 | 04:06 | 3.50 GB | 2.50 m |
+| DJI_20240906103442_0004_D.MP4 | 10:34:42, Sep 06 2024 | 04:07 | 3.50 GB | 2.50 m |
+| DJI_20240906103850_0005_D.MP4 | 10:38:50, Sep 06 2024 | 04:08 | 3.50 GB | 2.50 m |
+| DJI_20240906104511_0007_D.MP4 | 10:45:11, Sep 06 2024 | 04:05 | 3.50 GB | 2.50 m |
+| DJI_20240906104917_0008_D.MP4 | 10:49:17, Sep 06 2024 | 04:04 | 3.50 GB | 2.50 m |
+| DJI_20240906105321_0009_D.MP4 | 10:53:21, Sep 06 2024 | 00:56 | 836 MB | 2.50 m |
+| DJI_20240906105621_0010_D.MP4 | 10:56:21, Sep 06 2024 | 04:05 | 3.50 GB | 3.75 m |
+| DJI_20240906110027_0011_D.MP4 | 11:00:27, Sep 06 2024 | 04:04 | 3.50 GB | 3.75 m |
+| DJI_20240906110432_0012_D.MP4 | 11:04:32, Sep 06 2024 | 00:28 | 426 MB | 3.75 m |
 | | | | |
 | | **Total** | 30:07 | 25.7 GB |
 
@@ -238,7 +238,7 @@ Installation instructions and further instructions on the code in `./src/` and d
 
 
 ## Acknowledgements:
-We would like to thank Catherine Elliot and the other organizers of the *Cycling Research Board Conference (CRB2024)*, and the initiative *Pro Velo Canton Zurich* for promoting the mass-cycling experiment amongst all the experiment participants. Moreover, we would like to thank Judith van den Hoeven for facilitating the coordination with participants, and *Veloplan GmbH* for the provision of bikes. 
+We would like to thank Catherine Elliot and the other organizers of the *Cycling Research Board Annual Meeting (CRB2024)*, and the initiative *Pro Velo Kanton Zurich* for promoting the mass-cycling experiment amongst all the experiment participants. Moreover, we would like to thank Judith van den Hoeven for facilitating the coordination with participants, and *Veloplan GmbH* for the provision of bikes. 
 
 Research was partially funded by the "BikeZ: Model Suite for Mass Cycling as a Service Simulation" Innovation project supported by Innosuisse (grant agreement: 123.077 IP-SBM).
 
