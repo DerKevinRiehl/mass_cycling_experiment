@@ -244,12 +244,12 @@ Research was partially funded by the "BikeZ: Model Suite for Mass Cycling as a S
 
 ## Publications
 ```
-Mass-Cycling Experiment Trajectory Dataset (2025).
-Riehl, K. and El-Baklish, S.K. and Ni, Y-C. and Ramseier, T. and Kouvelas, T. and Makridis, M.
-(Submitted to Data in Brief)
+BikeZ-ETH – A Mass-Cycling Trajectory Dataset from a Controlled Experiment (2026).
+Riehl, K. and El-Baklish, S.K. and Ni, Y-C. and Kouvelas, A. and Makridis, M.
+(Accepted in Scientific Data)
 ```
 ```
-The Bicycle Fundamental Diagram: Empirical Insights into Bicycle Flow for Sustainable Urban Mobility (2025).
-El-Baklish, S.K. and Riehl, K. and Ni, Y-C. and Ramseier, T. and Kouvelas, T. and Makridis, M.
-(Submitted to Scientific Reports)
+Quantifying Bicycle Flow Efficiency: Inference of the Fundamental Diagram from Experimental Observations (2026).
+El-Baklish, S.K. and Riehl, K. and Ni, Y-C. and Kouvelas, A. and Makridis, M.
+(Submitted to Nature Communications)
 ```
